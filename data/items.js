@@ -20691,7 +20691,11 @@ window.RUG_ITEMS = [
     "listingName": "Silver Creek by Bloomsburg Carpet",
     "social": [
       "https://www.instagram.com/bloomsburgcarpet/"
-    ]
+    ],
+    "image": "https://upload.jidipi.com/assets/images/background.webp",
+    "imageCredit": "goods.jidipi.com (image from goods.jidipi.com)",
+    "imagePage": "https://goods.jidipi.com/d00102320/en/bloomsburg-in-grain-rug",
+    "imageSource": "auto"
   },
   {
     "id": "co-bumi-karpet",
