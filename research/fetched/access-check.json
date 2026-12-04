@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-11-03T18:09:40.753Z",
+ "checkedAt": "2026-12-04T07:26:15.326Z",
  "robots": {
   "https://museumcollection.winterthur.org": {
    "status": "allows",
@@ -51,7 +51,7 @@
   },
   "https://www.google.com": {
    "status": "allows",
-   "aiBlocks": false
+   "aiBlocks": true
   },
   "https://search.worldcat.org": {
    "status": "allows",
@@ -102,7 +102,7 @@
    "aiBlocks": false
   },
   "https://dcp-production-container.library.cornell.edu": {
-   "status": "allows",
+   "status": "none (405)",
    "aiBlocks": false
   },
   "https://www.marketresearch.amdigital.co.uk": {
@@ -194,8 +194,8 @@
    "aiBlocks": false
   },
   "https://www.dhu.edu.cn": {
-   "status": "unreachable",
-   "error": "fetch failed"
+   "status": "none (404)",
+   "aiBlocks": false
   },
   "https://m.chinabgao.com": {
    "status": "allows",
@@ -226,8 +226,8 @@
    "aiBlocks": false
   },
   "https://epaper.oeeee.com": {
-   "status": "unreachable",
-   "error": "fetch failed"
+   "status": "none (404)",
+   "aiBlocks": false
   },
   "https://www.hongkongheritage.org": {
    "status": "none (403)",
@@ -326,8 +326,8 @@
    "aiBlocks": false
   },
   "https://nkie.nankai.edu.cn": {
-   "status": "unreachable",
-   "error": "fetch failed"
+   "status": "none (404)",
+   "aiBlocks": false
   },
   "https://m.sohu.com": {
    "status": "disallows all tools",
@@ -402,8 +402,8 @@
    "aiBlocks": true
   },
   "https://www.taipingcarpets.com": {
-   "status": "none (403)",
-   "aiBlocks": false
+   "status": "allows",
+   "aiBlocks": true
   },
   "https://wiltoncarpets.com": {
    "status": "allows",
@@ -426,7 +426,7 @@
    "aiBlocks": true
   },
   "https://kids.britannica.com": {
-   "status": "allows",
+   "status": "none (403)",
    "aiBlocks": false
   },
   "https://philadelphiaencyclopedia.org": {
@@ -459,11 +459,11 @@
   },
   "https://museumcollection.hagley.org": {
    "status": "allows",
-   "aiBlocks": false
+   "aiBlocks": true
   },
   "https://www.edwardfields.com": {
-   "status": "none (404)",
-   "aiBlocks": false
+   "status": "allows",
+   "aiBlocks": true
   },
   "https://www.kasthall.com": {
    "status": "allows",
@@ -478,8 +478,8 @@
    "aiBlocks": false
   },
   "https://www.le.be": {
-   "status": "allows",
-   "aiBlocks": false
+   "status": "unreachable",
+   "error": "fetch failed"
   },
   "https://yamagatadantsu.co.jp": {
    "status": "allows",
@@ -627,7 +627,7 @@
   },
   "https://journals.socantscot.org": {
    "status": "allows",
-   "aiBlocks": false
+   "aiBlocks": true
   },
   "https://connecticuthistory.org": {
    "status": "allows",
@@ -670,11 +670,11 @@
    "aiBlocks": true
   },
   "https://udspace.udel.edu": {
-   "status": "allows",
-   "aiBlocks": true
+   "status": "unreachable",
+   "error": "The operation was aborted due to timeout"
   },
   "https://assets.cambridge.org": {
-   "status": "none (404)",
+   "status": "none (403)",
    "aiBlocks": false
   },
   "https://www.chattanoogan.com": {
@@ -706,7 +706,7 @@
    "aiBlocks": false
   },
   "https://cc-tapis.com": {
-   "status": "allows",
+   "status": "none (429)",
    "aiBlocks": false
   },
   "https://hackaday.io": {
@@ -778,7 +778,7 @@
    "aiBlocks": false
   },
   "https://www.bdonline.co.uk": {
-   "status": "allows",
+   "status": "none (403)",
    "aiBlocks": false
   },
   "https://commons.wikimedia.org": {
@@ -850,6 +850,346 @@
    "aiBlocks": false
   },
   "https://whyy.org": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://elle.com.br": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://www.cover-magazine.com": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://www.instagram.com": {
+   "status": "disallows all tools",
+   "aiBlocks": true
+  },
+  "https://www.theskinny.co.uk": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://www.pbs.org": {
+   "status": "none (403)",
+   "aiBlocks": false
+  },
+  "https://www.sltrib.com": {
+   "status": "allows",
+   "aiBlocks": true
+  },
+  "https://www.timeout.com": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://luxesource.com": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://www.homofaber.com": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://rinoartdistrict.org": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://www.rugnews.com": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://lb.salonemilano.it": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://nanimarquina.com": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://rugnews.com": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://www.1stdibs.com": {
+   "status": "allows",
+   "aiBlocks": true
+  },
+  "https://www.indesignlive.com": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://apadanarugsandcarpets.com": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://marcphillipsrugs.com": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://floortrendsmag.com": {
+   "status": "none (403)",
+   "aiBlocks": false
+  },
+  "https://creativemattersinc.squarespace.com": {
+   "status": "allows",
+   "aiBlocks": true
+  },
+  "https://www.pierrefrey.com": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://www.kravet.com": {
+   "status": "allows",
+   "aiBlocks": true
+  },
+  "https://www.ligne-roset.com": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://rausgegangen.de": {
+   "status": "disallows all tools",
+   "aiBlocks": true
+  },
+  "https://www.artmoment.cz": {
+   "status": "none (403)",
+   "aiBlocks": false
+  },
+  "https://www.craftalliance.org": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://dovecotstudios.com": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://www.dynamo.ch": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://radiokrakow.pl": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://classbento.co.uk": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://classbento.com.au": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://obby.co.uk": {
+   "status": "none (404)",
+   "aiBlocks": false
+  },
+  "https://www.craftanddesign.com": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://themakery.de": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://sellwerk.de": {
+   "status": "none (404)",
+   "aiBlocks": false
+  },
+  "https://www.2ser.com": {
+   "status": "none (429)",
+   "aiBlocks": false
+  },
+  "https://secretglasgow.com": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://www.hamburg-tourism.de": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://www.jalan.net": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://tufty5.tilda.ws": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://www.craftscouncil.org.uk": {
+   "status": "allows",
+   "aiBlocks": true
+  },
+  "https://handmayk.com": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://rhagallery.ie": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://eyeondesign.aiga.org": {
+   "status": "none (404)",
+   "aiBlocks": false
+  },
+  "https://www.mak.at": {
+   "status": "none (404)",
+   "aiBlocks": false
+  },
+  "https://www.appletonmuseum.org": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://thevisualist.org": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://www.shelflife.co.za": {
+   "status": "allows",
+   "aiBlocks": true
+  },
+  "https://www.theguardsman.com": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://www.uwsp.edu": {
+   "status": "allows",
+   "aiBlocks": true
+  },
+  "https://handmadecanberra.com.au": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://ginzamag.com": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://catalog.freshpaint.co.il": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://heypop.kr": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://www.katia.com": {
+   "status": "allows",
+   "aiBlocks": true
+  },
+  "https://www.floortrendsmag.com": {
+   "status": "none (403)",
+   "aiBlocks": false
+  },
+  "https://rugsociety.eu": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://lab.therugcompany.com": {
+   "status": "unreachable",
+   "error": "fetch failed"
+  },
+  "https://pdf.archiexpo.com": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://www.etoffe.com": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://www.interiordaily.com": {
+   "status": "allows",
+   "aiBlocks": true
+  },
+  "https://www.archiexpo.com": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://athomeincanada.ca": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://suzannelovellinc.com": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://thehouseofthings.com": {
+   "status": "allows",
+   "aiBlocks": true
+  },
+  "https://archipro.co.nz": {
+   "status": "allows",
+   "aiBlocks": true
+  },
+  "https://www.harpersbazaar.in": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://make.works": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://shop-jubi.com": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://syracuse.makerfaire.com": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://www.garmentory.com": {
+   "status": "allows",
+   "aiBlocks": true
+  },
+  "https://www.cedarsunion.org": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://www.palmspringslife.com": {
+   "status": "allows",
+   "aiBlocks": true
+  },
+  "https://www.faire.com": {
+   "status": "none (403)",
+   "aiBlocks": false
+  },
+  "https://www.funbooker.com": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://www.eventbrite.co.uk": {
+   "status": "allows",
+   "aiBlocks": true
+  },
+  "https://fondazionegiuliani.org": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://www.irenebrination.com": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://www.boredpanda.com": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://www.barlavento.pt": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://surfacemag.com": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://www.teletica.com": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://www.fcnews.net": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://www.shaggies-amsterdam.com": {
+   "status": "allows",
+   "aiBlocks": false
+  },
+  "https://pieceshome.com": {
    "status": "allows",
    "aiBlocks": false
   }
@@ -948,7 +1288,7 @@
    "url": "https://www.thehenryford.org/search?q=carpet",
    "verdict": "ok",
    "status": 200,
-   "title": "Search",
+   "title": "",
    "robots": "allows"
   },
   {
@@ -978,9 +1318,9 @@
   {
    "name": "Books & texts / WorldCat",
    "url": "https://search.worldcat.org/search?q=carpet",
-   "verdict": "bot check",
-   "status": 429,
-   "title": "Access denied | search.worldcat.org used Cloudflare to restrict access | search.worldcat.org | Cloud",
+   "verdict": "ok",
+   "status": 200,
+   "title": "",
    "robots": "allows"
   },
   {
@@ -1239,15 +1579,15 @@
    "url": "https://doi.org/10.1353/sgo.1974.0010",
    "verdict": "bot check",
    "status": 200,
-   "moved": "https://muse.jhu.edu/verify?url=%2Farticle%2F430656&r=3330509",
+   "moved": "https://muse.jhu.edu/verify?url=%2Farticle%2F430656&r=2475632",
    "robots": "none (404)"
   },
   {
    "id": "article-walters-wheeler-1984",
-   "title": "Client Challenge",
+   "title": "JSTOR: 406 Not Acceptable",
    "url": "https://doi.org/10.2307/214099",
-   "verdict": "ok (moved)",
-   "status": 200,
+   "verdict": "error (406)",
+   "status": 406,
    "moved": "https://www.jstor.org/stable/214099?origin=crossref",
    "robots": "none (404)"
   },
@@ -1270,11 +1610,11 @@
   },
   {
    "id": "book-bigelow-century",
-   "title": "A century of carpet and rug making in America: Home Economics Archive: Research, Tradition and Histo",
+   "title": "Human Verification",
    "url": "https://dcp-production-container.library.cornell.edu/catalog/hearth4306128",
-   "verdict": "ok",
-   "status": 200,
-   "robots": "allows"
+   "verdict": "bot check",
+   "status": 405,
+   "robots": "none (405)"
   },
   {
    "id": "ucsb-bigelow-sample-book",
@@ -1463,7 +1803,7 @@
   },
   {
    "id": "mfah-157589",
-   "title": "Just a moment...",
+   "title": "Attention Required! | Cloudflare",
    "url": "https://emuseum.mfah.org/objects/157589/bed-rug",
    "verdict": "bot check",
    "status": 403,
@@ -1479,7 +1819,7 @@
   },
   {
    "id": "chs-candlewick-group",
-   "title": "Candlewick Bedcovering – Works – eMuseum",
+   "title": "An exception has occurred – eMuseum",
    "url": "https://emuseum.chs.org/emuseum/objects/13443/candlewick-bedcovering",
    "verdict": "ok",
    "status": 200,
@@ -1519,7 +1859,7 @@
   },
   {
    "id": "book-bed-ruggs-1972",
-   "title": "Bed ruggs/1722-1833. | Item Details | Research Catalog | NYPL",
+   "title": "",
    "url": "https://www.nypl.org/research/research-catalog/bib/b10248634",
    "verdict": "ok",
    "status": 200,
@@ -1645,18 +1985,18 @@
   },
   {
    "id": "ner-cn-sun-yize",
-   "title": "Donghua team wins 2010 National Science and Technology Progress Award for digital tufting looms",
+   "title": "孙以泽",
    "url": "https://www.dhu.edu.cn/2015/0309/c18935a59358/page.htm",
-   "verdict": "unreachable",
-   "error": "ETIMEDOUT",
-   "robots": "unreachable"
+   "verdict": "ok",
+   "status": 200,
+   "robots": "none (404)"
   },
   {
    "id": "ner-cn-imports-2025",
-   "title": "China still imports high-end tufting machines",
+   "title": "2025年03月份簇绒地毯织机进口数据统计(84479011)",
    "url": "https://m.chinabgao.com/stat/stats/67490776.html",
-   "verdict": "unreachable",
-   "error": "The operation was aborted due to timeout",
+   "verdict": "ok",
+   "status": 200,
    "robots": "allows"
   },
   {
@@ -1746,7 +2086,7 @@
    "url": "https://epaper.oeeee.com/epaper/G/html/2022-11/14/content_27066.htm",
    "verdict": "ok",
    "status": 200,
-   "robots": "unreachable"
+   "robots": "none (404)"
   },
   {
    "id": "ner-hk-taiping-needle",
@@ -1974,7 +2314,7 @@
   },
   {
    "id": "ner-de-1956-mecheels",
-   "title": "DeWiki &gt; Tufting",
+   "title": "Tufting &#x2013; DeWiki",
    "url": "https://dewiki.de/Lexikon/Tufting",
    "verdict": "ok",
    "status": 200,
@@ -1990,7 +2330,7 @@
   },
   {
    "id": "ner-de-no-machines",
-   "title": "DeWiki &gt; Tufting",
+   "title": "Tufting &#x2013; DeWiki",
    "url": "https://dewiki.de/Lexikon/Tufting",
    "verdict": "ok",
    "status": 200,
@@ -2023,11 +2363,11 @@
   },
   {
    "id": "ner-chase-tianjin-primary",
-   "title": "《天津地毯工業》 Republican-era Chinese primary source (scan)",
+   "title": "方显廷回忆在南开大学经济研究所的事业与生活",
    "url": "https://nkie.nankai.edu.cn/2017/0502/c11716a121465/page.htm",
-   "verdict": "unreachable",
-   "error": "ETIMEDOUT",
-   "robots": "unreachable"
+   "verdict": "ok",
+   "status": 200,
+   "robots": "none (404)"
   },
   {
    "id": "ner-chase-sohu-series",
@@ -2456,10 +2796,11 @@
   },
   {
    "id": "co-mohawk",
-   "title": "Our Growth Story | Mohawk Industries, Inc.",
+   "title": "About: Our Story | Mohawk Industries, Inc.",
    "url": "https://mohawkind.com/about/our-growth-story.php",
-   "verdict": "ok",
+   "verdict": "ok (moved)",
    "status": 200,
+   "moved": "https://mohawkind.com/about/our-story",
    "robots": "allows"
   },
   {
@@ -2488,7 +2829,7 @@
   },
   {
    "id": "co-creative-accents",
-   "title": "OUR STORY",
+   "title": "Our Story &#8211; Creative Accents",
    "url": "https://creativeaccents.com/our-story/",
    "verdict": "ok",
    "status": 200,
@@ -2516,7 +2857,7 @@
    "url": "https://www.taipingcarpets.com/about/heritage",
    "verdict": "ok",
    "status": 200,
-   "robots": "none (403)"
+   "robots": "allows"
   },
   {
    "id": "wilton-1741",
@@ -2580,7 +2921,7 @@
    "url": "https://kids.britannica.com/students/article/rug-and-carpet/276811",
    "verdict": "bot check",
    "status": 403,
-   "robots": "allows"
+   "robots": "none (403)"
   },
   {
    "id": "woven-slump-1920s",
@@ -3032,7 +3373,7 @@
   },
   {
    "id": "co-merida",
-   "title": "MERIDA",
+   "title": "Luxury Natural Fiber Rugs &amp; Textile Art | Merida Studio",
    "url": "https://meridastudio.com/",
    "verdict": "ok",
    "status": 200,
@@ -3265,11 +3606,11 @@
   },
   {
    "id": "co-edward-fields",
-   "title": "",
+   "title": "Just a moment...",
    "url": "https://www.edwardfields.com/about/heritage",
-   "verdict": "ok",
-   "status": 200,
-   "robots": "none (404)"
+   "verdict": "bot check",
+   "status": 403,
+   "robots": "allows"
   },
   {
    "id": "co-kasthall",
@@ -3297,11 +3638,11 @@
   },
   {
    "id": "co-limited-edition",
-   "title": "Limited Edition: High-end &amp; custom-made rugs",
+   "title": "Limited Edition",
    "url": "https://www.le.be/",
-   "verdict": "ok",
-   "status": 200,
-   "robots": "allows"
+   "verdict": "unreachable",
+   "error": "ECONNRESET",
+   "robots": "unreachable"
   },
   {
    "id": "co-yamagata-dantsu",
@@ -3321,7 +3662,7 @@
   },
   {
    "id": "co-roger-oates",
-   "title": "Explore Hand Tufted Rugs - Roger Oates Design",
+   "title": "Hand Tufted Archive - Roger Oates Design",
    "url": "https://www.rogeroates.com/explore-hand-tufted/",
    "verdict": "ok",
    "status": 200,
@@ -3457,7 +3798,7 @@
   },
   {
    "id": "co-godfrey-hirst",
-   "title": "About Us - Godfrey Hirst | Australia",
+   "title": "",
    "url": "https://www.godfreyhirst.com/au/about-us",
    "verdict": "ok",
    "status": 200,
@@ -3474,11 +3815,10 @@
   },
   {
    "id": "co-oriental-weavers",
-   "title": "Oriental Weavers",
+   "title": "Just a moment...",
    "url": "https://orientalweavers.com/history/",
-   "verdict": "gone (not found)",
-   "status": 404,
-   "moved": "https://orientalweavers.com/en/history",
+   "verdict": "bot check",
+   "status": 403,
    "robots": "allows"
   },
   {
@@ -3564,10 +3904,10 @@
   },
   {
    "id": "co-surya",
-   "title": "Surya at 50: Honoring craft, community and continued growth | Home Accents Today",
+   "title": "Attention Required! | Cloudflare",
    "url": "https://www.homeaccentstoday.com/rugs/surya-at-50-honoring-craft-community-and-continued-growth",
-   "verdict": "ok",
-   "status": 200,
+   "verdict": "bot check",
+   "status": 403,
    "robots": "allows"
   },
   {
@@ -3803,16 +4143,8 @@
    "robots": "allows"
   },
   {
-   "id": "co-tuft-the-world",
-   "title": "Tuft the World &ndash; Chronicle Books",
-   "url": "https://www.chroniclebooks.com/products/tuft-the-world",
-   "verdict": "ok",
-   "status": 200,
-   "robots": "allows"
-  },
-  {
    "id": "book-tuft-the-world-2024",
-   "title": "Tuft the World &ndash; Chronicle Books",
+   "title": "",
    "url": "https://www.chroniclebooks.com/products/tuft-the-world",
    "verdict": "ok",
    "status": 200,
@@ -3956,9 +4288,9 @@
   },
   {
    "id": "book-christie-1800-carpet-sale",
-   "title": "A catalogue of 150 pieces of elegant Brussels, Wilton, V... | Item Details | Research Catalog | NYPL",
+   "title": "",
    "url": "https://www.nypl.org/research/research-catalog/bib/b14693993",
-   "verdict": "ok",
+   "verdict": "bot check",
    "status": 200,
    "robots": "allows"
   },
@@ -4052,11 +4384,11 @@
   },
   {
    "id": "thesis-mcfadden-arbuthnot-drafts",
-   "title": "Early nineteenth-century British carpet patterns",
+   "title": "Early nineteenth-century British carpet patterns (46 'Brussels' drafts by I. Arbuthnot, 1803–06 and 1813–17)",
    "url": "https://udspace.udel.edu/items/87a6bdac-8a10-499b-8263-a957d9a595d7",
-   "verdict": "ok",
-   "status": 200,
-   "robots": "allows"
+   "verdict": "unreachable",
+   "error": "The operation was aborted due to timeout",
+   "robots": "unreachable"
   },
   {
    "id": "wint-pre-wilton-leads",
@@ -4064,7 +4396,7 @@
    "url": "https://assets.cambridge.org/97805213/41073/sample/9780521341073ws.pdf",
    "verdict": "ok",
    "status": 200,
-   "robots": "none (404)"
+   "robots": "none (403)"
   },
   {
    "id": "finding-cnc-mechanical-pattern-attachments",
@@ -4252,11 +4584,11 @@
   },
   {
    "id": "finding-cnc-european-robotufting-studios",
-   "title": "Just a moment...",
+   "title": "Vercel Security Checkpoint",
    "url": "https://cc-tapis.com/made-in-milan",
    "verdict": "bot check",
-   "status": 403,
-   "robots": "allows"
+   "status": 429,
+   "robots": "none (429)"
   },
   {
    "id": "event-trueblood-robotic-tufting-2022",
@@ -4461,10 +4793,10 @@
   },
   {
    "id": "process-sewn-yarn-sewn-chs",
-   "title": "Yarn-sewn hearth rug, 1800–1820 (Connecticut Historical Society 2010.409.0)",
+   "title": "An exception has occurred – eMuseum",
    "url": "https://emuseum.chs.org/emuseum/objects/13050/hearth-rug",
-   "verdict": "unreachable",
-   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "verdict": "ok",
+   "status": 200,
    "robots": "none (404)"
   },
   {
@@ -4505,7 +4837,7 @@
    "url": "https://kids.britannica.com/students/article/rug-and-carpet/276811",
    "verdict": "bot check",
    "status": 403,
-   "robots": "allows"
+   "robots": "none (403)"
   },
   {
    "id": "process-industrial-needlepunch",
@@ -4521,15 +4853,15 @@
    "url": "https://kids.britannica.com/students/article/rug-and-carpet/276811",
    "verdict": "bot check",
    "status": 403,
-   "robots": "allows"
+   "robots": "none (403)"
   },
   {
    "id": "process-industrial-flocked",
-   "title": "CPD 26 2013: Electrostatically flocked flooring | Features | Building Design",
+   "title": "403 Forbidden",
    "url": "https://www.bdonline.co.uk/cpd/cpd-26-2013-electrostatically-flocked-flooring/5063206.article",
-   "verdict": "ok",
-   "status": 200,
-   "robots": "allows"
+   "verdict": "bot check",
+   "status": 403,
+   "robots": "none (403)"
   },
   {
    "id": "process-industrial-fusion-bonded",
@@ -4541,10 +4873,10 @@
   },
   {
    "id": "process-industrial-printed",
-   "title": "Printed carpet: flat-screen (1962) and rotary-screen (1968) printing of pile carpet, then jet dyeing",
+   "title": "Newsletter 05/2023 | ZIMMER AUSTRIA",
    "url": "https://web.archive.org/web/20230616194018/https://www.zimmer-austria.com/en/node/6296",
-   "verdict": "unreachable",
-   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "verdict": "ok",
+   "status": 200,
    "robots": "none (404)"
   },
   {
@@ -5119,10 +5451,10 @@
   },
   {
    "id": "artist-qualeasha-wood",
-   "title": "",
+   "title": "Artist Qualeasha Wood Launches Tapestries | Hypebae",
    "url": "https://hypebae.com/2023/6/qualeasha-wood-tl-dr-tapestries-exhibition-works-details",
    "verdict": "ok",
-   "status": 202,
+   "status": 200,
    "robots": "allows"
   },
   {
@@ -5153,6 +5485,1290 @@
    "id": "u-mvyjj0jgz1c5k",
    "title": "CONTENTdm",
    "url": "https://album.atlantahistorycenter.com/digital/collection/p17222coll18/id/584",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "artist-alex-rocca",
+   "title": "Tufting leva texturas e aconchego à decoração - ELLE Brasil",
+   "url": "https://elle.com.br/?p=12727",
+   "verdict": "ok (moved)",
+   "status": 200,
+   "moved": "https://elle.com.br/lifestyle/tufting-leva-texturas-e-aconchego-a-decoracao",
+   "robots": "allows"
+  },
+  {
+   "id": "artist-caroline-kaufman",
+   "title": "Tufted Art: Caroline Kaufman - COVER magazine",
+   "url": "https://www.cover-magazine.com/2022/03/11/tufted-art-caroline-kaufman/",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "artist-hanna-eidson",
+   "title": "Hanna Eidson, H.H. Hooks: tufted rugs, known for her fish rugs, Halifax",
+   "url": "https://www.instagram.com/h.h.hooks/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "artist-molly-kent",
+   "title": "Local Heroes design column: Rug tufting - The Skinny",
+   "url": "https://www.theskinny.co.uk/art/showcase/local-heroes-rug-tufting-silenzio-molly-kent",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "artist-sachiko-janek",
+   "title": "arts IN focus | Fiber Artist Sachiko Janek &amp; Painter Bonnie Joann | Season 13 | Episode 9 | PBS",
+   "url": "https://www.pbs.org/video/fiber-artist-sachiko-janek-painter-bonnie-joann-zfq9x8",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "none (403)"
+  },
+  {
+   "id": "artist-simone-elizabeth-saunders",
+   "title": "Simone Elizabeth Saunders: hand-tufted and punch-needle portraits, Calgary",
+   "url": "https://www.instagram.com/simoneelizabethsaunders/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "co-weft-poland",
+   "title": "Weft.: tufted rugs, textiles and furniture, Poland",
+   "url": "https://www.instagram.com/weft_handcrafted_rugs/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "co-la-tactile-lab",
+   "title": "LA Tactile Lab: material lab and school with tufting courses, Los Angeles",
+   "url": "https://www.instagram.com/latactilelab/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "co-tuft-house-la",
+   "title": "Tuft House LA: tufting studio and school, Los Angeles",
+   "url": "https://www.instagram.com/tufthousela/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "co-tuftxpvd",
+   "title": "TuftxPVD: tuft-your-own rug studio, Pawtucket, Rhode Island",
+   "url": "https://www.instagram.com/tuftxpvd/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "co-rug-lounge-slc",
+   "title": "Rug tufting in Salt Lake City: Try it at new 9th and 9th studio Rug Lounge",
+   "url": "https://www.sltrib.com/news/business/2026/05/30/rug-tufting-salt-lake-city-try-it/",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "co-tuft-tuft-berlin",
+   "title": "Tuft Tuft Berlin: tufting workshops, custom rugs and events, Berlin",
+   "url": "https://www.instagram.com/tufttuft_berlin/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "co-tufting-studio-keke",
+   "title": "tufting studio KEKE: make-your-own rug workshops, Tokyo",
+   "url": "https://www.instagram.com/keke_rug/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "co-tuft-club",
+   "title": "timeout.sg",
+   "url": "https://www.timeout.com/singapore/art/inside-the-first-tufting-studio-in-singapore-paint-in-yarn",
+   "verdict": "bot check",
+   "status": 403,
+   "moved": "https://www.timeout.sg/art/inside-the-first-tufting-studio-in-singapore-paint-in-yarn",
+   "robots": "allows"
+  },
+  {
+   "id": "co-bangalore-tufting-studio",
+   "title": "Bangalore Tufting Studio: tufting workshops and events, Bengaluru",
+   "url": "https://www.instagram.com/tuftingstudio.blr/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "co-tufting-mex",
+   "title": "Tufting Mex: tufting courses and custom rugs, Mexico City",
+   "url": "https://www.instagram.com/tufting_mex/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "co-gio-tufting",
+   "title": "Gio Tufting: tufting courses and custom rugs, Santiago",
+   "url": "https://www.instagram.com/gio.tufting/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "co-tufting-maroc",
+   "title": "Tufting Maroc: custom tufted rugs, Morocco",
+   "url": "https://www.instagram.com/tufting.maroc/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "co-miyoshi-rug",
+   "title": "MIYOSHI RUG: tufted rugs from a rug factory, Tokushima",
+   "url": "https://www.instagram.com/miyoshirug/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "artist-felicia-murray",
+   "title": "Be Enchanted By Felicia Murray’s Fiber Wonderlands | LUXE Interiors + Design",
+   "url": "https://luxesource.com/oregon-fiber-artist-felicia-murray/",
+   "verdict": "ok (moved)",
+   "status": 200,
+   "moved": "https://luxesource.com/architecture-design/oregon-fiber-artist-felicia-murray/",
+   "robots": "allows"
+  },
+  {
+   "id": "artist-meg-little",
+   "title": "Meg Little, Tufter in Middletown, RI, USA, presented by Homo Faber",
+   "url": "https://www.homofaber.com/en/artisans/meg_little-tufting-middletown_ri",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "co-magic-carpets-denver",
+   "title": "Rug Tufting Workshop | RiNo Art District | Denver, CO",
+   "url": "https://rinoartdistrict.org/do/rug-tufting-workshop",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "co-tuftest-class-atlanta",
+   "title": "The Tuftest Class In Town: rug-making classes, Atlanta",
+   "url": "https://www.instagram.com/thetuftestguyintown/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "co-capel-rugs",
+   "title": "Capel Showcases New Dynamic, High-Value Hand-Tufts at HPMKT | News | Rug News",
+   "url": "https://www.rugnews.com/news-archives/capel-showcases-new-dynamic-highvalue-handtufts-at-9512",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "co-carpet-edition",
+   "title": "Access denied | Salone del Mobile",
+   "url": "https://lb.salonemilano.it/en/prodotti/carpet-edition/lustrous-carpets",
+   "verdict": "bot check",
+   "status": 403,
+   "moved": "https://www.salonemilano.it/en/prodotti/carpet-edition/lustrous-carpets",
+   "robots": "allows"
+  },
+  {
+   "id": "co-feizy",
+   "title": "The Essential Rug Buyers’ Guide to Las Vegas Market | News | Rug News",
+   "url": "https://www.rugnews.com/news-archives/the-essential-rug-buyers-guide-to-las-vegas-market-9432",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "co-gan-rugs",
+   "title": "GAN Takes Home 2023 NYCxDESIGN Award in Residential Flooring | News | Rug News",
+   "url": "https://www.rugnews.com/news-archives/gan-takes-home-2023-nycxdesign-award-in-residentia-8916",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "co-loloi",
+   "title": "Loloi Debuts Nine New Collections Across Weaves, Styles for Las Vegas Market | News | Rug News",
+   "url": "https://www.rugnews.com/news-archives/loloi-debuts-nine-new-collections-across-weaves-st-9448",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "co-nanimarquina",
+   "title": "nanimarquina at Milan Design Week 2026",
+   "url": "https://nanimarquina.com/en/blogs/magazine/nanimarquina-en-milan-design-week",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "co-stark",
+   "title": "COVER Connect Expands Rug Roster with at least 37 Exhibitors, Including Several Newcomers | News | R",
+   "url": "https://rugnews.com/news-archives/cover-connect-expands-rug-roster-with-at-least-37-8985",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "co-superfluous-things",
+   "title": "Top Sellers and Makers from Around the World - 1stDibs",
+   "url": "https://www.1stdibs.com/dealers/superfluous--tuft-the-world",
+   "verdict": "ok (moved)",
+   "status": 200,
+   "moved": "https://www.1stdibs.com/seller-directory/",
+   "robots": "allows"
+  },
+  {
+   "id": "co-ferreira-de-sa",
+   "title": "Ferreira De Sá Makes A Hand-Tufted Tribute To The Year Of The Pig - Indesignlive",
+   "url": "https://www.indesignlive.com/singapore/happenings/ferreira-de-sa-makes-hand-tufted-tribute-year-pig",
+   "verdict": "ok (moved)",
+   "status": 200,
+   "moved": "https://www.indesignlive.com/articles/ferreira-de-sa-makes-hand-tufted-tribute-year-pig",
+   "robots": "allows"
+  },
+  {
+   "id": "co-apadana",
+   "title": "Modern Free-style 5 Wool Custom Rug &ndash; Apadana Rugs &amp; Carpets",
+   "url": "https://apadanarugsandcarpets.com/products/modern-free-style-5-wool-custom-rug-1",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "co-marc-phillips",
+   "title": "Luxury Handmade Rugs in Los Angeles and NYC | Marc Phillips Rugs",
+   "url": "https://marcphillipsrugs.com/brand",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "co-warp-and-weft",
+   "title": "",
+   "url": "https://floortrendsmag.com/articles/92297-warp-weft-adds-geometriques-to-its-modern-collection-of-rugs",
+   "verdict": "bot check",
+   "status": 403,
+   "moved": "https://www.bnpmedia.com/floor-trends-installation-discontinued/",
+   "robots": "none (403)"
+  },
+  {
+   "id": "co-hatsu",
+   "title": "",
+   "url": "https://www.1stdibs.com/furniture/rugs-carpets/indian-rugs/hand-tufted-picknick-rug-hatsu/id-f_32624222",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "co-creative-matters",
+   "title": "Creative Matters Inc.: Custom Rugs, Carpets &amp; Wallcoverings",
+   "url": "https://creativemattersinc.squarespace.com/custom-rugs",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "co-pierre-frey",
+   "title": "Pierre Frey | Carpets Furry - MULTICOLORE (FT497001)",
+   "url": "https://www.pierrefrey.com/en/carpets-rugs/FT497001-furry",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "co-kravet",
+   "title": "Hucty - Snow | Kravet",
+   "url": "https://www.kravet.com/hucty-snow-ck-102258-snow",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "co-patterson-flynn",
+   "title": "",
+   "url": "https://www.1stdibs.com/furniture/rugs-carpets/chinese-rugs/schumacher-malachite-area-rug-hand-tufted-wool-silk-patterson-flynn/id-f_14810231",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "co-ligne-roset",
+   "title": "Just a moment...",
+   "url": "https://www.ligne-roset.com/en/p/rugs/rug-entrelacs-1243",
+   "verdict": "bot check",
+   "status": 403,
+   "robots": "allows"
+  },
+  {
+   "id": "co-aditas-atelier",
+   "title": "Aditas Atelier: rug tufting workshops, Munich",
+   "url": "https://rausgegangen.de/events/tufting-workshop-4h-in-munchen-teppich-50x50cm-5/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "co-art-moment-arttuft",
+   "title": "Access temporarily blocked",
+   "url": "https://www.artmoment.cz/en/arttuft/",
+   "verdict": "bot check",
+   "status": 403,
+   "robots": "none (403)"
+  },
+  {
+   "id": "co-craft-alliance",
+   "title": "Page not found - Craft Alliance",
+   "url": "https://www.craftalliance.org/?p=12511",
+   "verdict": "gone (not found)",
+   "status": 404,
+   "robots": "allows"
+  },
+  {
+   "id": "co-detroit-rug-co",
+   "title": "Detroit Rug Co.: tufting workshops, Detroit",
+   "url": "https://www.instagram.com/detroitrugcompany/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "co-detroit-tuft",
+   "title": "Detroit Tuft: tufting experience and classes, Detroit",
+   "url": "https://www.instagram.com/detroittuft313/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "co-dovecot-studios",
+   "title": "SOLD OUT Two-Day Rug Tufting Experience",
+   "url": "https://dovecotstudios.com/whats-on/2-day-rug-tufting-experience",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "co-dynamo-zurich",
+   "title": "",
+   "url": "https://www.dynamo.ch/kurs/tufting-course",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "co-enjoy-studio",
+   "title": "Pierwsze studio tuftingu w Krakowie – tutaj możesz stworzyć własny dywan – Radio Kraków",
+   "url": "https://radiokrakow.pl/audycje/pierwsze-studio-tuftingu-w-krakowie-tutaj-mozesz-stworzyc-wlasny-dywan",
+   "verdict": "ok (moved)",
+   "status": 200,
+   "moved": "https://radiokrakow.pl/audycje/publicystyka/przed-hejnalem/pierwsze-studio-tuftingu-w-krakowie-tutaj-mozesz-stworzyc-wlasny-dywan/166639",
+   "robots": "allows"
+  },
+  {
+   "id": "co-fluus-fraanje",
+   "title": "flüüs&fraanje: tufting studio and workshops, Hamburg",
+   "url": "https://rausgegangen.de/en/organizations/tufting-workshops-bei-fluusfraanje/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "co-fulham-textile-studio",
+   "title": "Just a moment...",
+   "url": "https://classbento.co.uk/tufting-basics-workshop-london",
+   "verdict": "bot check",
+   "status": 403,
+   "robots": "allows"
+  },
+  {
+   "id": "co-habibi-bazaar",
+   "title": "Habibi Bazaar: rug tufting workshops at Sawyer Yards, Houston",
+   "url": "https://www.instagram.com/habibibazaar/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "co-house-of-hobby",
+   "title": "Just a moment...",
+   "url": "https://classbento.com.au/c/wadq",
+   "verdict": "bot check",
+   "status": 403,
+   "robots": "allows"
+  },
+  {
+   "id": "co-omo-diy",
+   "title": "London tufting - handmade rugs and mirrors | Obby",
+   "url": "https://obby.co.uk/classes/crafts/knitting/london-tufting---handmade-rugs-and-mirrors-1673297475",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "none (404)"
+  },
+  {
+   "id": "co-polisu-art-studio",
+   "title": "Tufting Class: Make a 40x40cm Rug Adelaide | Events | ClassBento",
+   "url": "https://classbento.com.au/tufting-class-make-a-40x40cm-rug-adelaide",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "co-soft-spot-studio",
+   "title": "Page not found | Manchester Craft and Design Centre",
+   "url": "https://www.craftanddesign.com/workshops/rug-tufting-workshop/",
+   "verdict": "gone (not found)",
+   "status": 404,
+   "robots": "allows"
+  },
+  {
+   "id": "co-studio-knot",
+   "title": "studio knot: design-led tufting workshops, Stuttgart",
+   "url": "https://rausgegangen.de/en/events/tufting-workshop-teppich-16/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "co-the-makery-berlin",
+   "title": "The Makery",
+   "url": "https://themakery.de/tufting_workshop_create_a_fluffy_artwork/Berlin",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "co-the-tufting-spot-birmingham",
+   "title": "The Tufting Spot | Jewellery Quarter, Birmingham | ClassBento",
+   "url": "https://classbento.co.uk/the-tufting-spot",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "co-touf-touf-cgn",
+   "title": "Touf Touf CGN | Tufting Workshop Köln in Köln",
+   "url": "https://sellwerk.de/firmenprofil/touf-touf-cgn--tufting-workshop-koeln",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "none (404)"
+  },
+  {
+   "id": "co-tuft-and-craft",
+   "title": "Vercel Security Checkpoint",
+   "url": "https://www.2ser.com/stories/discover-the-art-of-tufting-and-create-your-own-custom-rug-with-tuft-and-craft-in-sydney",
+   "verdict": "bot check",
+   "status": 429,
+   "robots": "none (429)"
+  },
+  {
+   "id": "co-tufter-studio",
+   "title": "You Can Learn Tufting At This Rug-Making Art Workshop In Glasgow",
+   "url": "https://secretglasgow.com/tufter-studio/",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "co-tufting-hamburg",
+   "title": "Fehler 404 – Seite nicht gefunden",
+   "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungsorte/tufting-hamburg/",
+   "verdict": "gone (not found)",
+   "status": 404,
+   "robots": "allows"
+  },
+  {
+   "id": "co-tufting-studio-crea",
+   "title": "�y�ő�29%�����ztufting studio CREA�b�\\��E�A�N�Z�X�E�����N�[�|�� - �y������net�z",
+   "url": "https://www.jalan.net/kankou/spt_guide000000219531/",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "co-tufty5studio",
+   "title": "Copy of Tufting MasterClass",
+   "url": "https://tufty5.tilda.ws/en",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "co-estudio-tomm",
+   "title": "Estudio Tomm: tufted pieces and made-to-measure rugs, Uruguay",
+   "url": "https://www.instagram.com/estudiotomm/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "co-rug-addicts",
+   "title": "Rug Addicts: tuft studio, Monterrey",
+   "url": "https://www.instagram.com/rug_addicts/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "artist-anna-gravelle",
+   "title": "Just a moment...",
+   "url": "https://www.craftscouncil.org.uk/directory/anna-gravelle",
+   "verdict": "bot check",
+   "status": 403,
+   "robots": "allows"
+  },
+  {
+   "id": "artist-art-by-zo-culture",
+   "title": "Art By Zo Culture: tufted rugs, fibre art and sculptural objects, Lagos",
+   "url": "https://www.instagram.com/artbyzoculture/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "artist-asad-azizi",
+   "title": "Veiled, Not Hidden by Asad Azizi | Handmayk Dubai",
+   "url": "https://handmayk.com/products/veiled-not-hidden-by-asad-azizi",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "artist-asha-murray",
+   "title": "Page not found - RHA Gallery",
+   "url": "https://rhagallery.ie/events/masterclasses/asha-murray",
+   "verdict": "gone (not found)",
+   "status": 404,
+   "robots": "allows"
+  },
+  {
+   "id": "artist-atelier-paolo",
+   "title": "Atelier Paolo (Guillaume Neves): tufted rugs, objects and teaching, Bordeaux",
+   "url": "https://www.instagram.com/atelierpaolo/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "artist-atelier-taftique",
+   "title": "Atelier Taftique (Jules Vissers): hand-tufted and embroidered tapestries, Florence",
+   "url": "https://www.instagram.com/taftique_textile_art/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "artist-audrey-hancock",
+   "title": "Tufting Has Become the “Designer’s Coloring Book” – Eye on Design",
+   "url": "https://eyeondesign.aiga.org/tufting-has-become-the-designers-coloring-book/",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "none (404)"
+  },
+  {
+   "id": "artist-bettina-willnauer",
+   "title": "MAK-it! Paradise Rug Tufting Workshop - MAK Museum Vienna",
+   "url": "https://www.mak.at/en/education/mak-it_paradise_rug_tufting_workshop",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "none (404)"
+  },
+  {
+   "id": "artist-charlita-rae-whitehead",
+   "title": "Every Fiber of My Being | Appleton Museum of Art / College of Central Florida",
+   "url": "https://www.appletonmuseum.org/exhibitions/every-fiber-of-my-being/",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "artist-dekodaka",
+   "title": "Davide (Dekodaka): pop-culture tufted rugs and tufting tutorials, Rome",
+   "url": "https://www.instagram.com/dekodaka/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "artist-gabe-lanza",
+   "title": "Gabe Lanza: This Is Not A Rug - The Visualist",
+   "url": "https://thevisualist.org/?p=105283",
+   "verdict": "ok (moved)",
+   "status": 200,
+   "moved": "https://thevisualist.org/2019/09/gabe-lanza-this-is-not-a-rug/",
+   "robots": "allows"
+  },
+  {
+   "id": "artist-henry-hamilton",
+   "title": "Just a moment...",
+   "url": "https://www.shelflife.co.za/magazine/henry-hamilton-s-hide-and-seek-exhibition-interview",
+   "verdict": "bot check",
+   "status": 403,
+   "robots": "allows"
+  },
+  {
+   "id": "artist-jennifer-banzaca",
+   "title": "Jennifer Banzaca Paints with Yarn for &quot;Vivid Visions&quot; - The Guardsman",
+   "url": "https://www.theguardsman.com/jennifer-banzaca-paints-with-yarn-for-vivid-visions/",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "artist-liv-aanrud",
+   "title": "",
+   "url": "https://www.uwsp.edu/news/article/carlsten-story-spun-slow/",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "artist-loop-lab",
+   "title": "Loop LAB - Handmade Canberra",
+   "url": "https://handmadecanberra.com.au/directory/loop-lab/",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "artist-maja-michaelsdotter-eriksson",
+   "title": "Maja Michaelsdotter, Tufter in Malmö, Sweden, presented by Homo Faber",
+   "url": "https://www.homofaber.com/en/artisans/maja-michaelsdotter-eriksson-ctp7yk",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "artist-mofu-rug",
+   "title": "Mofu Rug: tufted rugs by a tufting artist, Japan",
+   "url": "https://www.instagram.com/mofurug/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "artist-pakuchi-hitomi",
+   "title": "ハッピーな気持ちになれる、ぱくちーひとみのタフティングアート | 【GINZA】東京発信の最新ファッション＆カルチャー情報",
+   "url": "https://ginzamag.com/culture/tufting_2023",
+   "verdict": "ok (moved)",
+   "status": 200,
+   "moved": "https://ginzamag.com/categories/culture/319760",
+   "robots": "allows"
+  },
+  {
+   "id": "artist-studio-yarnatak",
+   "title": "ארכיון Studio Yarnatak - Freshpaint Catalog",
+   "url": "https://catalog.freshpaint.co.il/en/artist/studio-yarnatak/",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "artist-sung-young-eun",
+   "title": "수공예 열풍의 중심! 터프팅 전문 공방 앤드엣",
+   "url": "https://heypop.kr/n/31596",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "artist-twee-muizen",
+   "title": "How to tuft a weaving | Creative process with videos by Twee Muizen",
+   "url": "https://www.katia.com/blog/en/how-to-tuft-a-weaving-videos-creative-process/",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "co-allybello",
+   "title": "Five Rug Exhibitors Take Home Awards at ICFF 2025 | News | Rug News",
+   "url": "https://www.rugnews.com/news-archives/five-rug-exhibitors-take-home-awards-at-icff-2025-9556",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "co-amer-rugs",
+   "title": "COVER Connect NY Adds 10+ New Area Rug Exhibitors | News | Rug News",
+   "url": "https://rugnews.com/news-archives/cover-connect-adds-10-new-area-rug-exhibitors--9317",
+   "verdict": "ok (moved)",
+   "status": 200,
+   "moved": "https://www.rugnews.com/news-archives/cover-connect-ny-adds-10-new-area-rug-exhibitors--9317",
+   "robots": "allows"
+  },
+  {
+   "id": "co-cella-carpet",
+   "title": "Rug Buyers Turn Out to Shop High-End Rugs at CCLV | News | Rug News",
+   "url": "https://rugnews.com/news-archives/rug-buyers-turn-out-to-shop-highend-rugs-at-cclv--9464",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "co-couristan",
+   "title": "Record Lineup of Rug Exhibitors Eye Hospitality Sector at Busy BDNY | News | Rug News",
+   "url": "https://www.rugnews.com/news-archives/record-lineup-of-rug-exhibitors-eye-hospitality-se-9384",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "co-crosby-street-studios",
+   "title": "Record Lineup of Rug Exhibitors Eye Hospitality Sector at Busy BDNY | News | Rug News",
+   "url": "https://www.rugnews.com/news-archives/record-lineup-of-rug-exhibitors-eye-hospitality-se-9384",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "co-jd-staron",
+   "title": "JD Staron Picks Up Best in Flooring ICFF Editors Award | News | Rug News",
+   "url": "https://www.rugnews.com/news-archives/jd-staron-picks-up-best-in-flooring-icff-editors-a-8910",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "co-jov",
+   "title": "Rugs at NYCxDESIGN 2025: ICFF and Beyond | News | Rug News",
+   "url": "https://www.rugnews.com/news-archives/rugs-at-nycxdesign-2025-icff-and-beyond-9552",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "co-kateha",
+   "title": "Cutting-Edge Rugs on Tap at 3 Days Of Design | News | Rug News",
+   "url": "https://www.rugnews.com/news-archives/cuttingedge-rugs-on-tap-at-3-days-of-design-9844",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "co-layered",
+   "title": "Layered Fêtes 10th Anniversary By Reimagining Mainstay Prints",
+   "url": "https://interiordesign.net/products/layered-tenth-anniversary-signature-prints-2025/",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "co-linie-design",
+   "title": "Exclusive Preview: Contemporary High-End Area Rug Labels at Copenhagen's 3 Days of Design | News | R",
+   "url": "https://www.rugnews.com/news-archives/exclusive-preview-contemporary-highend-area-rug-la-9570",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "co-massimo-copenhagen",
+   "title": "Exclusive Preview: Contemporary High-End Area Rug Labels at Copenhagen's 3 Days of Design | News | R",
+   "url": "https://www.rugnews.com/news-archives/exclusive-preview-contemporary-highend-area-rug-la-9570",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "co-nourison",
+   "title": "",
+   "url": "https://www.floortrendsmag.com/articles/113518-nourison-home-unveils-new-rug-collections-at-high-point-market-2025",
+   "verdict": "bot check",
+   "status": 403,
+   "moved": "https://www.bnpmedia.com/floor-trends-installation-discontinued/",
+   "robots": "none (403)"
+  },
+  {
+   "id": "co-rebel-carpets",
+   "title": "Rug Buyers Turn Out to Shop Innovative Rugs at COVER Connect New York | News | Rug News",
+   "url": "https://www.rugnews.com/news-archives/rug-buyers-turn-out-to-shop-innovative-rugs-at-cov-9036",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "co-rhyme-studio",
+   "title": "COVER Connect New York 2023 brand preview part 1 - COVER magazine",
+   "url": "https://www.cover-magazine.com/2023/06/28/cover-connect-new-york-2023-brand-preview-part-1/",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "co-rug-society",
+   "title": "Salone del Mobile: A Celebration of Luxury, Innovation with Rug&#039;Societ",
+   "url": "https://rugsociety.eu/blog/2025/03/27/salone-del-mobile-2025-a-celebration-of-luxury-with-rugsociety/",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "co-the-rug-company",
+   "title": "The Rug Company: luxury designer rugs, mostly hand-knotted, with a hand-tufted contract range",
+   "url": "https://lab.therugcompany.com/?p=1662",
+   "verdict": "unreachable",
+   "error": "ENOTFOUND",
+   "robots": "unreachable"
+  },
+  {
+   "id": "co-amini",
+   "title": "Just a moment...",
+   "url": "https://pdf.archiexpo.com/pdf/amini/amini-magazine-2015/148503-274816.html",
+   "verdict": "bot check",
+   "status": 403,
+   "robots": "allows"
+  },
+  {
+   "id": "co-nodus",
+   "title": "Camouflage Micro Rug - Nodus",
+   "url": "https://www.etoffe.com/en/rugs/26479-camouflage-micro-rug-nodus.html",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "co-beiriz",
+   "title": "Inside the loom: Beiriz Rugs, where heritage meets contemporary design",
+   "url": "https://www.interiordaily.com/article/9859357/inside-the-loom-beiriz-rugs-where-heritage-meets-contemporary-design/",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "co-manufacture-de-tapis-de-bourgogne",
+   "title": "Just a moment...",
+   "url": "https://www.archiexpo.com/soc/manufacture-tapis-bourgogne-150761.html",
+   "verdict": "bot check",
+   "status": 403,
+   "robots": "allows"
+  },
+  {
+   "id": "artist-watson-soule",
+   "title": "MAGIC CARPETS &#8211; Home in Canada",
+   "url": "https://athomeincanada.ca/decorating/magic-carpets",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "co-art-loom",
+   "title": "Art + Loom - Suzanne Lovell Inc.",
+   "url": "https://suzannelovellinc.com/blog/art-loom/",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "co-kaymanta",
+   "title": "",
+   "url": "https://www.1stdibs.com/furniture/rugs-carpets/western-european-rugs/hand-tufted-wool-rug-boston-design-contemporary-style-9-x-12-ft/id-f_40557792",
+   "verdict": "ok (moved)",
+   "status": 200,
+   "moved": "https://www.1stdibs.com/furniture/rugs-carpets/western-european-rugs/mid-century-modern-hand-tufted-wool-rug-abstract-design-1950s/id-f_34864012/",
+   "robots": "allows"
+  },
+  {
+   "id": "co-ruggism",
+   "title": "Ruggism: artist-driven bespoke hand-tufted and hand-knotted rugs, Panipat",
+   "url": "https://thehouseofthings.com/outre-rug.html",
+   "verdict": "unreachable",
+   "error": "fetch failed",
+   "robots": "allows"
+  },
+  {
+   "id": "co-hanrad-bespoke-rugs",
+   "title": "Just a moment...",
+   "url": "https://archipro.co.nz/article/works-of-art-how-these-bespoke-new-zealand-rug-makers-turn-artwork-into-rugs-hanrad",
+   "verdict": "bot check",
+   "status": 403,
+   "robots": "allows"
+  },
+  {
+   "id": "co-humminghaus",
+   "title": "Artsy rugs that double as masterpieces for your home interiors - Harpers bazaar",
+   "url": "https://www.harpersbazaar.in/amp/fashion/photo/artsy-rugs-that-double-as-masterpieces-for-your-home-interiors-1211169-2025-05-11",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "co-turnberry-rug-works",
+   "title": "Turnberry Rug Works | Make Works",
+   "url": "https://make.works/companies/TurnberryRugWorks",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "co-cc-tapis",
+   "title": "Vercel Security Checkpoint",
+   "url": "https://cc-tapis.com/materials",
+   "verdict": "bot check",
+   "status": 429,
+   "robots": "none (429)"
+  },
+  {
+   "id": "co-jubi",
+   "title": "How Jubi Rugs Are Made — Handwoven to Order in Bhadohi · JUBI",
+   "url": "https://shop-jubi.com/pages/our-process",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "artist-tufty-co",
+   "title": "Maker Faire Syracuse",
+   "url": "https://syracuse.makerfaire.com/maker/entry/124",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "co-ugly-rugly",
+   "title": "Ugly Rugly PILLAR TUFTED VASE | Garmentory",
+   "url": "https://www.garmentory.com/sale/ugly-rugly/all/1258967-pillar-tufted-vase",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "artist-sam-lao",
+   "title": "Rug Tufting w/ Sam Lao - Cedars Union",
+   "url": "https://www.cedarsunion.org/event/rug-tufting-w-sam-lao/",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "co-lindstrom-rugs",
+   "title": "Attention Required! | Cloudflare",
+   "url": "https://www.palmspringslife.com/step-on-it/",
+   "verdict": "bot check",
+   "status": 403,
+   "robots": "allows"
+  },
+  {
+   "id": "co-food-and-rug-administration",
+   "title": "Just a moment...",
+   "url": "https://www.faire.com/brand/b_q7jrwd8mqf",
+   "verdict": "bot check",
+   "status": 403,
+   "robots": "none (403)"
+  },
+  {
+   "id": "co-mokette",
+   "title": "Atelier tufting à Lille : votre cours dès 95€",
+   "url": "https://www.funbooker.com/fr/category/atelier-tufting/lille",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "artist-mujer-woo",
+   "title": "",
+   "url": "https://www.eventbrite.co.uk/o/mujer-woo-103110338081",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "artist-caroline-achaintre",
+   "title": "PERMANENTE - Fondazione Giuliani",
+   "url": "https://fondazionegiuliani.org/exhibitions/permanente/?lang=en",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "artist-vanessa-barragao",
+   "title": "Hand-Crafted Fiber Art with Conscience: Spotlight on Vanessa Barragão |",
+   "url": "https://www.irenebrination.com/2019/12/15/vanessa-barragao-textiles-tapestries/",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "artist-ina-dyreborg",
+   "title": "21 Tufted Works By Ina Dyreborg Bringing An Artsy Touch To Ordinary Spaces | Bored Panda",
+   "url": "https://www.boredpanda.com/tufted-art-ina-dyreborg/",
+   "verdict": "ok (moved)",
+   "status": 200,
+   "moved": "https://2.boredpanda.com/tufted-art-ina-dyreborg/",
+   "robots": "allows"
+  },
+  {
+   "id": "artist-sonmun",
+   "title": "SÖNMUN: nasceu uma marca artesanal de decoração de interiores em Loulé",
+   "url": "https://www.barlavento.pt/?p=253361",
+   "verdict": "ok (moved)",
+   "status": 200,
+   "moved": "https://www.barlavento.pt/sonmun-nasceu-uma-marca-artesanal-de-decoracao-de-interiores-em-loule/",
+   "robots": "allows"
+  },
+  {
+   "id": "co-block-shop-textiles",
+   "title": "Meet the Comb Rug, a Vibrant Shag Floor Covering by Block Shop",
+   "url": "https://surfacemag.com/?p=68084",
+   "verdict": "ok (moved)",
+   "status": 200,
+   "moved": "https://www.surfacemag.com/articles/block-shop-textiles-comb-shag-rug/",
+   "robots": "allows"
+  },
+  {
+   "id": "artist-velvet-trippy-club",
+   "title": "",
+   "url": "https://www.teletica.com/artesanos-de-la-nada/stickers-ceramica-y-alfombras-creatividad-de-emprendimientos-nacionales-no-tiene-limites_337049",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "co-silver-creek-by-bloomsburg-carpet",
+   "title": "Silver Creek by Bloomsburg Carpet: tufted rugs, Bloomsburg",
+   "url": "https://www.instagram.com/bloomsburgcarpet/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "co-bumi-karpet",
+   "title": "Bumi Karpet: tufted rugs, Indonesia",
+   "url": "https://www.instagram.com/bumi_karpet/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "co-cahaya-indo-surya",
+   "title": "Cahaya Indo Surya: tufted rugs, Indonesia",
+   "url": "https://www.instagram.com/cahayaindosurya/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "co-chichi-tapis-paris",
+   "title": "Chichi Tapis Paris: tufted rugs, Paris",
+   "url": "https://www.instagram.com/chichiparis_/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "artist-cool-ruggings",
+   "title": "Cool Ruggings: tufted rugs and textile art, Atlanta",
+   "url": "https://www.instagram.com/coolruggings/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "co-forestcarpet",
+   "title": "Forestcarpet: tufted rugs, China",
+   "url": "https://www.instagram.com/forestcarpet_factory/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "co-gerry-shaw",
+   "title": "Gerry Shaw: tufted rugs, Scotland",
+   "url": "https://www.instagram.com/gerry.the.tufter/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "co-jiexin-carpet",
+   "title": "Jiexin Carpet: custom tufted and CNC rugs, Foshan",
+   "url": "https://www.instagram.com/jiexincarpet/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "co-lab-rugs",
+   "title": "Lab Rugs: hand-tufted and CNC rugs, Portugal",
+   "url": "https://www.instagram.com/labrugsfactory/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "artist-lala-touffe",
+   "title": "lala.touffe: tufted rugs and textile art, Paris",
+   "url": "https://www.instagram.com/lala.touffe/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "artist-lets-punch-design",
+   "title": "Lets Punch Design (Özge): tufted rugs and textile art, Turkey",
+   "url": "https://www.instagram.com/lets.punch/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "co-l-m-custom-carpets",
+   "title": "L & M Custom Carpets: tufted rugs, Woodcliff Lake",
+   "url": "https://www.instagram.com/lmcustomcarpets/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "co-loominology",
+   "title": "Loominology: hand-tufted custom rugs, Istanbul",
+   "url": "https://www.instagram.com/loominology/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "artist-atelier-mathoumatou",
+   "title": "Atelier Mathoumatou: tufted rugs and textile art, France",
+   "url": "https://www.instagram.com/mathoumatou/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "artist-tufting-atolyesi",
+   "title": "Tufting atölyesi (modern.savan): tufted rugs and textile art, İzmir",
+   "url": "https://www.instagram.com/modern.savan/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "artist-mooody",
+   "title": "Mooody: tufted rugs and textile art, Bariloche",
+   "url": "https://www.instagram.com/mooody.rugs/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "artist-mandy-calderon",
+   "title": "Mandy Calderón: tufted rugs and textile art, Salt Lake City",
+   "url": "https://www.instagram.com/munchnrugz/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "artist-not-another-classic-rug",
+   "title": "Not Another Classic Rug: tufted rugs and textile art, Barcelona",
+   "url": "https://www.instagram.com/notanotherclassicrug/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "artist-opal-rugs",
+   "title": "Opal Rugs: tufted rugs and textile art, New Mexico",
+   "url": "https://www.instagram.com/opalrugs/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "co-opuss-hali",
+   "title": "Opuss Hali: tufted rugs, Paris",
+   "url": "https://www.instagram.com/opusshali/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "artist-rugsoda",
+   "title": "Rugsoda: tufted rugs and textile art, United States",
+   "url": "https://www.instagram.com/rugsoda/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "co-samovar",
+   "title": "Samovar: tufted rugs, Kuwait",
+   "url": "https://www.instagram.com/samovarcarpets/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "artist-some-tufthings",
+   "title": "some tufthings: tufted rugs and textile art, Switzerland",
+   "url": "https://www.instagram.com/some_tufthings/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "co-soutzoglou-carpets",
+   "title": "Soutzoglou Carpets: tufted rugs, Athens",
+   "url": "https://www.instagram.com/soutzoglou_carpets/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "artist-lisette-van-maurik",
+   "title": "Steil Studio (Lisette van Maurik): tufted rugs and textile art, Netherlands",
+   "url": "https://www.instagram.com/steilstudio/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "co-stitch",
+   "title": "stitch (Aleptex): tufted rugs, Morocco",
+   "url": "https://www.instagram.com/stitch__rugs/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "artist-the-rug-dealer",
+   "title": "The Rug Dealer: tufted rugs and textile art, United States",
+   "url": "https://www.instagram.com/therugdealer.co/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "co-the-rugs-story",
+   "title": "The Rugs Story: tufted rugs, New Delhi",
+   "url": "https://www.instagram.com/therugstory/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "co-tuft-jo",
+   "title": "Tuft.jo: tufting classes, Amman",
+   "url": "https://www.instagram.com/tuft.jo/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "artist-vernon-st-rugs",
+   "title": "Vernon St Rugs: tufted rugs and textile art, Los Angeles",
+   "url": "https://www.instagram.com/vernon.st.rugs/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "co-yann-carpet",
+   "title": "Yann Carpet (얀카페트): tufted rugs, South Korea",
+   "url": "https://www.instagram.com/yanncarpet/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "co-zenith-rugs",
+   "title": "Zenith: Raising the bar for custom rugs - Floor Covering News",
+   "url": "https://www.fcnews.net/2014/06/zenith-raising-the-bar-for-custom-rugs/",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "artist-zoetic-art-studio",
+   "title": "Zoetic Art Studio: tufted rugs and textile art, United States",
+   "url": "https://www.instagram.com/zoeticartstudio/",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "u-mw88206mir9qa",
+   "title": "",
+   "url": "https://www.shaggies-amsterdam.com/?srsltid=AYCX9vJSu5w5SaL0KoqdzYVl8hDM-J2EbcNnqwOS614EUsQXIYGTXliZ",
+   "verdict": "ok",
+   "status": 200,
+   "robots": "allows"
+  },
+  {
+   "id": "u-mw88bgpyboe28",
+   "title": "I am the Alphabet",
+   "url": "https://www.instagram.com/iamthealphabet/?hl=en",
+   "verdict": "robots: keep out",
+   "robots": "disallows all tools"
+  },
+  {
+   "id": "u-mw8imrqyvd6e7",
+   "title": "Pieces - home design products",
+   "url": "https://pieceshome.com/?srsltid=AYCX9vJrpO2zEpTdqzeD3O6ZZrsBcV6w029q2JuxrLCuW9YUG1XDgrVU",
    "verdict": "ok",
    "status": 200,
    "robots": "allows"
@@ -5199,7 +6815,8 @@
    "records": 3,
    "verdicts": {
     "bot check": 1,
-    "ok (moved)": 2
+    "error (406)": 1,
+    "ok (moved)": 1
    }
   },
   "bandyheritagecenter.pastperfectonline.com": {
@@ -5211,7 +6828,7 @@
   "dcp-production-container.library.cornell.edu": {
    "records": 1,
    "verdicts": {
-    "ok": 1
+    "bot check": 1
    }
   },
   "findingaids.hagley.org": {
@@ -5289,8 +6906,7 @@
   "emuseum.chs.org": {
    "records": 2,
    "verdicts": {
-    "ok": 1,
-    "unreachable": 1
+    "ok": 2
    }
   },
   "collection.folkartmuseum.org": {
@@ -5314,7 +6930,8 @@
   "nypl.org": {
    "records": 2,
    "verdicts": {
-    "ok": 2
+    "ok": 1,
+    "bot check": 1
    }
   },
   "thehenryford.org": {
@@ -5380,13 +6997,13 @@
   "dhu.edu.cn": {
    "records": 1,
    "verdicts": {
-    "unreachable": 1
+    "ok": 1
    }
   },
   "m.chinabgao.com": {
    "records": 1,
    "verdicts": {
-    "unreachable": 1
+    "ok": 1
    }
   },
   "163.com": {
@@ -5399,8 +7016,7 @@
    "records": 7,
    "verdicts": {
     "ok (moved)": 1,
-    "ok": 5,
-    "unreachable": 1
+    "ok": 6
    }
   },
   "epaper.tianjinwe.com": {
@@ -5580,7 +7196,7 @@
   "nkie.nankai.edu.cn": {
    "records": 1,
    "verdicts": {
-    "unreachable": 1
+    "ok": 1
    }
   },
   "m.sohu.com": {
@@ -5652,7 +7268,7 @@
   "mohawkind.com": {
    "records": 1,
    "verdicts": {
-    "ok": 1
+    "ok (moved)": 1
    }
   },
   "thedeloscompany.com": {
@@ -5790,7 +7406,7 @@
   "edwardfields.com": {
    "records": 1,
    "verdicts": {
-    "ok": 1
+    "bot check": 1
    }
   },
   "kasthall.com": {
@@ -5814,7 +7430,7 @@
   "le.be": {
    "records": 1,
    "verdicts": {
-    "ok": 1
+    "unreachable": 1
    }
   },
   "yamagatadantsu.co.jp": {
@@ -5934,7 +7550,7 @@
   "orientalweavers.com": {
    "records": 1,
    "verdicts": {
-    "gone (not found)": 1
+    "bot check": 1
    }
   },
   "merinos.com.tr": {
@@ -6000,7 +7616,7 @@
   "homeaccentstoday.com": {
    "records": 1,
    "verdicts": {
-    "ok": 1
+    "bot check": 1
    }
   },
   "hofmann-handtuft.de": {
@@ -6010,9 +7626,9 @@
    }
   },
   "chroniclebooks.com": {
-   "records": 2,
+   "records": 1,
    "verdicts": {
-    "ok": 2
+    "ok": 1
    }
   },
   "paradigmarts.org": {
@@ -6108,7 +7724,7 @@
   "udspace.udel.edu": {
    "records": 1,
    "verdicts": {
-    "ok": 1
+    "unreachable": 1
    }
   },
   "assets.cambridge.org": {
@@ -6154,15 +7770,15 @@
    }
   },
   "interiordesign.net": {
-   "records": 1,
+   "records": 2,
    "verdicts": {
-    "ok": 1
+    "ok": 2
    }
   },
   "cc-tapis.com": {
-   "records": 1,
+   "records": 2,
    "verdicts": {
-    "bot check": 1
+    "bot check": 2
    }
   },
   "hackaday.io": {
@@ -6270,7 +7886,7 @@
   "bdonline.co.uk": {
    "records": 1,
    "verdicts": {
-    "ok": 1
+    "bot check": 1
    }
   },
   "commons.wikimedia.org": {
@@ -6364,9 +7980,9 @@
    }
   },
   "cover-magazine.com": {
-   "records": 1,
+   "records": 3,
    "verdicts": {
-    "ok": 1
+    "ok": 3
    }
   },
   "coolcuration.com": {
@@ -6412,6 +8028,502 @@
    }
   },
   "whyy.org": {
+   "records": 1,
+   "verdicts": {
+    "ok": 1
+   }
+  },
+  "elle.com.br": {
+   "records": 1,
+   "verdicts": {
+    "ok (moved)": 1
+   }
+  },
+  "instagram.com": {
+   "records": 57,
+   "verdicts": {
+    "robots: keep out": 57
+   }
+  },
+  "theskinny.co.uk": {
+   "records": 1,
+   "verdicts": {
+    "ok": 1
+   }
+  },
+  "pbs.org": {
+   "records": 1,
+   "verdicts": {
+    "ok": 1
+   }
+  },
+  "sltrib.com": {
+   "records": 1,
+   "verdicts": {
+    "ok": 1
+   }
+  },
+  "timeout.com": {
+   "records": 1,
+   "verdicts": {
+    "bot check": 1
+   }
+  },
+  "luxesource.com": {
+   "records": 1,
+   "verdicts": {
+    "ok (moved)": 1
+   }
+  },
+  "homofaber.com": {
+   "records": 2,
+   "verdicts": {
+    "ok": 2
+   }
+  },
+  "rinoartdistrict.org": {
+   "records": 1,
+   "verdicts": {
+    "ok": 1
+   }
+  },
+  "rugnews.com": {
+   "records": 16,
+   "verdicts": {
+    "ok": 15,
+    "ok (moved)": 1
+   }
+  },
+  "lb.salonemilano.it": {
+   "records": 1,
+   "verdicts": {
+    "bot check": 1
+   }
+  },
+  "nanimarquina.com": {
+   "records": 1,
+   "verdicts": {
+    "ok": 1
+   }
+  },
+  "1stdibs.com": {
+   "records": 4,
+   "verdicts": {
+    "ok (moved)": 2,
+    "ok": 2
+   }
+  },
+  "indesignlive.com": {
+   "records": 1,
+   "verdicts": {
+    "ok (moved)": 1
+   }
+  },
+  "apadanarugsandcarpets.com": {
+   "records": 1,
+   "verdicts": {
+    "ok": 1
+   }
+  },
+  "marcphillipsrugs.com": {
+   "records": 1,
+   "verdicts": {
+    "ok": 1
+   }
+  },
+  "floortrendsmag.com": {
+   "records": 2,
+   "verdicts": {
+    "bot check": 2
+   }
+  },
+  "creativemattersinc.squarespace.com": {
+   "records": 1,
+   "verdicts": {
+    "ok": 1
+   }
+  },
+  "pierrefrey.com": {
+   "records": 1,
+   "verdicts": {
+    "ok": 1
+   }
+  },
+  "kravet.com": {
+   "records": 1,
+   "verdicts": {
+    "ok": 1
+   }
+  },
+  "ligne-roset.com": {
+   "records": 1,
+   "verdicts": {
+    "bot check": 1
+   }
+  },
+  "rausgegangen.de": {
+   "records": 3,
+   "verdicts": {
+    "robots: keep out": 3
+   }
+  },
+  "artmoment.cz": {
+   "records": 1,
+   "verdicts": {
+    "bot check": 1
+   }
+  },
+  "craftalliance.org": {
+   "records": 1,
+   "verdicts": {
+    "gone (not found)": 1
+   }
+  },
+  "dovecotstudios.com": {
+   "records": 1,
+   "verdicts": {
+    "ok": 1
+   }
+  },
+  "dynamo.ch": {
+   "records": 1,
+   "verdicts": {
+    "ok": 1
+   }
+  },
+  "radiokrakow.pl": {
+   "records": 1,
+   "verdicts": {
+    "ok (moved)": 1
+   }
+  },
+  "classbento.co.uk": {
+   "records": 2,
+   "verdicts": {
+    "bot check": 1,
+    "ok": 1
+   }
+  },
+  "classbento.com.au": {
+   "records": 2,
+   "verdicts": {
+    "bot check": 1,
+    "ok": 1
+   }
+  },
+  "obby.co.uk": {
+   "records": 1,
+   "verdicts": {
+    "ok": 1
+   }
+  },
+  "craftanddesign.com": {
+   "records": 1,
+   "verdicts": {
+    "gone (not found)": 1
+   }
+  },
+  "themakery.de": {
+   "records": 1,
+   "verdicts": {
+    "ok": 1
+   }
+  },
+  "sellwerk.de": {
+   "records": 1,
+   "verdicts": {
+    "ok": 1
+   }
+  },
+  "2ser.com": {
+   "records": 1,
+   "verdicts": {
+    "bot check": 1
+   }
+  },
+  "secretglasgow.com": {
+   "records": 1,
+   "verdicts": {
+    "ok": 1
+   }
+  },
+  "hamburg-tourism.de": {
+   "records": 1,
+   "verdicts": {
+    "gone (not found)": 1
+   }
+  },
+  "jalan.net": {
+   "records": 1,
+   "verdicts": {
+    "ok": 1
+   }
+  },
+  "tufty5.tilda.ws": {
+   "records": 1,
+   "verdicts": {
+    "ok": 1
+   }
+  },
+  "craftscouncil.org.uk": {
+   "records": 1,
+   "verdicts": {
+    "bot check": 1
+   }
+  },
+  "handmayk.com": {
+   "records": 1,
+   "verdicts": {
+    "ok": 1
+   }
+  },
+  "rhagallery.ie": {
+   "records": 1,
+   "verdicts": {
+    "gone (not found)": 1
+   }
+  },
+  "eyeondesign.aiga.org": {
+   "records": 1,
+   "verdicts": {
+    "ok": 1
+   }
+  },
+  "mak.at": {
+   "records": 1,
+   "verdicts": {
+    "ok": 1
+   }
+  },
+  "appletonmuseum.org": {
+   "records": 1,
+   "verdicts": {
+    "ok": 1
+   }
+  },
+  "thevisualist.org": {
+   "records": 1,
+   "verdicts": {
+    "ok (moved)": 1
+   }
+  },
+  "shelflife.co.za": {
+   "records": 1,
+   "verdicts": {
+    "bot check": 1
+   }
+  },
+  "theguardsman.com": {
+   "records": 1,
+   "verdicts": {
+    "ok": 1
+   }
+  },
+  "uwsp.edu": {
+   "records": 1,
+   "verdicts": {
+    "ok": 1
+   }
+  },
+  "handmadecanberra.com.au": {
+   "records": 1,
+   "verdicts": {
+    "ok": 1
+   }
+  },
+  "ginzamag.com": {
+   "records": 1,
+   "verdicts": {
+    "ok (moved)": 1
+   }
+  },
+  "catalog.freshpaint.co.il": {
+   "records": 1,
+   "verdicts": {
+    "ok": 1
+   }
+  },
+  "heypop.kr": {
+   "records": 1,
+   "verdicts": {
+    "ok": 1
+   }
+  },
+  "katia.com": {
+   "records": 1,
+   "verdicts": {
+    "ok": 1
+   }
+  },
+  "rugsociety.eu": {
+   "records": 1,
+   "verdicts": {
+    "ok": 1
+   }
+  },
+  "lab.therugcompany.com": {
+   "records": 1,
+   "verdicts": {
+    "unreachable": 1
+   }
+  },
+  "pdf.archiexpo.com": {
+   "records": 1,
+   "verdicts": {
+    "bot check": 1
+   }
+  },
+  "etoffe.com": {
+   "records": 1,
+   "verdicts": {
+    "ok": 1
+   }
+  },
+  "interiordaily.com": {
+   "records": 1,
+   "verdicts": {
+    "ok": 1
+   }
+  },
+  "archiexpo.com": {
+   "records": 1,
+   "verdicts": {
+    "bot check": 1
+   }
+  },
+  "athomeincanada.ca": {
+   "records": 1,
+   "verdicts": {
+    "ok": 1
+   }
+  },
+  "suzannelovellinc.com": {
+   "records": 1,
+   "verdicts": {
+    "ok": 1
+   }
+  },
+  "thehouseofthings.com": {
+   "records": 1,
+   "verdicts": {
+    "unreachable": 1
+   }
+  },
+  "archipro.co.nz": {
+   "records": 1,
+   "verdicts": {
+    "bot check": 1
+   }
+  },
+  "harpersbazaar.in": {
+   "records": 1,
+   "verdicts": {
+    "ok": 1
+   }
+  },
+  "make.works": {
+   "records": 1,
+   "verdicts": {
+    "ok": 1
+   }
+  },
+  "shop-jubi.com": {
+   "records": 1,
+   "verdicts": {
+    "ok": 1
+   }
+  },
+  "syracuse.makerfaire.com": {
+   "records": 1,
+   "verdicts": {
+    "ok": 1
+   }
+  },
+  "garmentory.com": {
+   "records": 1,
+   "verdicts": {
+    "ok": 1
+   }
+  },
+  "cedarsunion.org": {
+   "records": 1,
+   "verdicts": {
+    "ok": 1
+   }
+  },
+  "palmspringslife.com": {
+   "records": 1,
+   "verdicts": {
+    "bot check": 1
+   }
+  },
+  "faire.com": {
+   "records": 1,
+   "verdicts": {
+    "bot check": 1
+   }
+  },
+  "funbooker.com": {
+   "records": 1,
+   "verdicts": {
+    "ok": 1
+   }
+  },
+  "eventbrite.co.uk": {
+   "records": 1,
+   "verdicts": {
+    "ok": 1
+   }
+  },
+  "fondazionegiuliani.org": {
+   "records": 1,
+   "verdicts": {
+    "ok": 1
+   }
+  },
+  "irenebrination.com": {
+   "records": 1,
+   "verdicts": {
+    "ok": 1
+   }
+  },
+  "boredpanda.com": {
+   "records": 1,
+   "verdicts": {
+    "ok (moved)": 1
+   }
+  },
+  "barlavento.pt": {
+   "records": 1,
+   "verdicts": {
+    "ok (moved)": 1
+   }
+  },
+  "surfacemag.com": {
+   "records": 1,
+   "verdicts": {
+    "ok (moved)": 1
+   }
+  },
+  "teletica.com": {
+   "records": 1,
+   "verdicts": {
+    "ok": 1
+   }
+  },
+  "fcnews.net": {
+   "records": 1,
+   "verdicts": {
+    "ok": 1
+   }
+  },
+  "shaggies-amsterdam.com": {
+   "records": 1,
+   "verdicts": {
+    "ok": 1
+   }
+  },
+  "pieceshome.com": {
    "records": 1,
    "verdicts": {
     "ok": 1
